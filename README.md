@@ -15,6 +15,7 @@ be started from claude.ai or the Claude mobile app.
 | `systemd/claude-rc@doe.service` | `~/src/doe` |
 | `systemd/claude-rc@shroom-lord.service` | `~/src/shroom-lord` |
 | `systemd/claude-rc@tasker.service` | `~/src/tasker` |
+| `systemd/claude-rc@amoeba.service` | `~/src/amoeba` |
 
 All units expect `claude` at `~/.local/bin/claude`, restart 10 seconds after a failure, and start with the user manager.
 
